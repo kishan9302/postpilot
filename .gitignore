@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+!.env.example
+.*-backup-*/
+/workflow.json.json
+# Environment secrets
+.env
+.env.*
+!.env.example
+# Local backups
+*backup*
+*.bak
+# Private workflow exports
+workflow.json
+telegram-workflow.json
+# Vercel
+.vercel
+# Dependencies and builds
+node_modules/
+.next/
